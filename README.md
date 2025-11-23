@@ -4,6 +4,8 @@ Native C++/N-API addon that subscribes to Bitcoin Core ZMQ (`rawblock`) and deli
 
 **Educational project; don't use it in production.**
 
+[My Notes](NOTES.md)
+
 ## Requirements
 
 - Node.js (>= 18) and `node-gyp`

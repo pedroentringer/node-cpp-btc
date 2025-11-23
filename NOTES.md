@@ -196,7 +196,7 @@ bitcoin-cli -regtest getblock 7045217915d3...
 
 ---
 
-## Bitcoin Script Types
+## Supported Bitcoin Script Types
 
 | Script Type | Format                     | Description                                                         |
 | ----------- | -------------------------- | ------------------------------------------------------------------- |
@@ -205,3 +205,7 @@ bitcoin-cli -regtest getblock 7045217915d3...
 | P2WSH       | `0020<32-byte-hash>`       | SegWit v0 pay-to-witness-script-hash                                |
 | P2PKH       | `76a914<20-byte-hash>88ac` | Legacy pay-to-public-key-hash                                       |
 | P2SH        | `a914<20-byte-hash>87`     | Pay-to-script-hash                                                  |
+
+Full list ??
+
+![Full List](./github/mermaid-chart.png)
