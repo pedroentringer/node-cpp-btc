@@ -1,0 +1,22 @@
+{
+  "name": "node-cpp-btc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "lib-js/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node lib-js/example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-addon-api": "^8.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
