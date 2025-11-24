@@ -23,8 +23,9 @@ brew install zmq cppzmq openssl@3
 
 ```bash
 npm i               # install JS deps
-node-gyp clean      # Configure native build
-node-gyp configure  # build native addon
+node-gyp clean      # clean native build
+node-gyp configure  # configure native addon
+node-gyp build  # build native addon
 npm run build       # compile TS to lib-js
 ```
 
